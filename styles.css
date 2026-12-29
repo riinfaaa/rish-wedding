@@ -1,0 +1,54 @@
+:root{--wine:#6d0f22;--ivory:#f8f0e2;--gold:#a87a2e;--light:#e9c987;--ink:#3f2320;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:500 1.2rem/1.55 'Cormorant Garamond',Georgia,serif;color:var(--ink);text-align:center;background:var(--ivory) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' fill='none' stroke='%23b8944f' stroke-opacity='.2'%3E%3Cpath d='M36 0Q42 30 72 36Q42 42 36 72Q30 42 0 36Q30 30 36 0ZM0 0Q36 24 72 0M0 72Q36 48 72 72'/%3E%3Ccircle cx='36' cy='36' r='10'/%3E%3C/svg%3E")}
+main{max-width:640px;margin:auto;overflow:hidden;outline:0;box-shadow:0 0 60px #6d0f2226}
+section{position:relative;padding:3.5rem 1.5rem}
+h1,.script,.letter span{font-family:'Great Vibes',cursive;font-weight:400;color:var(--wine)}
+h1{font-size:clamp(3rem,14vw,4.8rem);line-height:1.15;margin:1rem 0}
+h1 span,h1 em{display:block}h1 em{font-size:.6em;color:var(--gold)}
+h2,h3{color:var(--wine);font-size:2rem;line-height:1.2}h3{font-size:1.5rem;margin-top:1rem}
+.hero{padding:env(safe-area-inset-top) 0 0}
+.arch{margin:min(48%,285px) .8rem 0;padding:4.25rem .8rem 1.5rem;background:#fbf5e9ee;border:1px solid var(--gold);outline:4px double var(--light);outline-offset:5px;border-radius:50% 50% 12px 12px/170px 170px 12px 12px}
+.bismillah{container-type:inline-size;width:100%;margin:0 0 .25rem}.bismillah span{display:block;white-space:nowrap;text-align:center;color:var(--wine);font:700 min(10cqw,2.6rem)/2 'Noto Naskh Arabic','Geeza Pro',serif}
+.shimmer{background:linear-gradient(100deg,#8a611c 35%,#d9ac55 50%,#8a611c 65%) 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
+.blessing{font-style:italic;font-size:1.3rem}
+.couple{display:block;width:min(72%,360px);margin:1.5rem auto 0;filter:drop-shadow(0 8px 14px #3f232040)}
+.bloom{position:absolute;width:min(52%,300px);pointer-events:none;z-index:2}
+.tr{top:0;right:0}.bl{bottom:0;left:0}
+.lamps{position:absolute;top:0;left:6%;width:min(28%,150px);transform-origin:top;animation:sway 6s ease-in-out infinite alternate}
+@keyframes sway{from{rotate:-2deg}to{rotate:2deg}}
+.divider{width:190px;fill:none;stroke:var(--gold);margin:1rem auto;display:block;max-width:80%}
+.details{list-style:none;font-size:1.35rem}.details li{padding:1.4rem 0;border-bottom:1px solid #a87a2e55}
+.details li:last-child{border:0}.details time,b{color:var(--wine);font-weight:700}.details time{display:block}
+.icon{display:block;width:44px;height:44px;margin:0 auto .6rem;fill:none;stroke:var(--gold);stroke-width:1.4}
+.wine{background:var(--wine);color:var(--ivory);border-block:6px double var(--light)}
+.wine h2,.wine .script{color:var(--light)}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin:1.8rem 0 1rem}
+.count div{border:1px solid var(--light);border-radius:50% 50% 6px 6px/35% 35% 6px 6px;padding:1.4rem 0 .7rem}
+.count b{display:block;font-size:2.2rem;color:#fff;font-variant-numeric:lining-nums tabular-nums}.count span{font-size:1rem}
+.venue{background:#fbf5e9;border:1px solid var(--gold);border-radius:50% 50% 10px 10px/120px 120px 10px 10px;padding:3rem 1rem 2rem}
+address{font-style:normal;margin:.5rem 0 1.5rem}
+.btn{display:inline-block;background:var(--wine);color:#fff6e3;border:1px solid var(--light);outline:1px solid var(--wine);outline-offset:4px;border-radius:40px;padding:.9rem 2.2rem;font:700 1.2rem 'Cormorant Garamond',serif;text-decoration:none;cursor:pointer}
+.closing{padding-bottom:13rem}.script{font-size:2.5rem;line-height:1.3;margin:1rem 0}
+:focus-visible{outline:3px solid #1d5fbf;outline-offset:4px}
+.reveal{opacity:0;translate:0 24px;transition:1s ease}.reveal.in{opacity:1;translate:0}
+.cover{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;background:radial-gradient(#8b1a30,#3d0712);padding:1rem}
+.cover.opening{animation:leave .6s 1.3s forwards}@keyframes leave{to{opacity:0;scale:1.08}}
+.cover .bloom{opacity:.9}.invited{font-size:clamp(1.8rem,8vw,2.6rem);font-style:italic;position:relative;z-index:3;filter:brightness(1.5)}
+.envelope{position:relative;width:min(82vw,340px);aspect-ratio:3/2;background:#d9c39b;perspective:900px;margin:2rem 0 1rem;box-shadow:0 20px 40px #0007}
+.letter,.pocket,.flap{position:absolute;inset:0}
+.letter{inset:8px 14px;background:#fff9ee;border:4px double var(--gold);display:flex;flex-direction:column;justify-content:center;line-height:1.2;transition:translate 1s .6s}
+.letter span{font-size:2rem}
+.pocket{z-index:2;background:linear-gradient(#f3e5c8,#e8d3a8);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%)}
+.flap{z-index:3;background:#ead7ae;clip-path:polygon(0 0,100% 0,50% 60%);transform-origin:top;transition:transform .7s,z-index 0s .35s}
+.seal{position:absolute;z-index:4;left:calc(50% - 32px);top:calc(60% - 32px);width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(#c59a4b,#85591b);color:#fff;font-size:1rem;transition:opacity .3s}
+.opening .flap{transform:rotateX(180deg);z-index:0}.opening .seal{opacity:0}.opening .letter{translate:0 -55%}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:25;overflow:hidden}
+.petals i{position:absolute;top:-30px;width:13px;height:17px;background:linear-gradient(135deg,#b52a45,#6d0f22);border-radius:80% 0 80% 40%;opacity:.6;animation:fall linear infinite}
+@keyframes fall{to{translate:60px 110vh;rotate:540deg}}
+.music{position:fixed;z-index:30;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));min-height:44px;padding:0 1rem;border-radius:30px;border:1px solid var(--light);background:var(--wine);color:#fff;font:700 1rem 'Cormorant Garamond',serif;cursor:pointer}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petals{display:none}.reveal{opacity:1;translate:0}.shimmer{color:#8a611c}.cover .shimmer{color:var(--light)}}
+.hero .tr{width:min(38%,230px)}
+.hero .lamps{width:min(20%,110px)}
+.hero{display:flow-root}
